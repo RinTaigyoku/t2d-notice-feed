@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "rev": "r-20261224-233358-5148",
+  "rev": "r-20261224-233401-4abb",
   "enabled": false,
-  "ts": 1798155238,
+  "ts": 1798155241,
   "ttl": 3600,
   "min_r": 0,
   "max_r": 0,
@@ -10,5 +10,5 @@
   "h_b64": "",
   "c_b64": "",
   "ref": "",
-  "sig": "MEUCIQDseGNQ1WIHjc37//aQFuryw9lSMaG2N0hz0kJWZSSSqwIgHtkqwPPTBwPjs2UpPDfkqOMoy4gbgMwPFjSg+TrTn38="
+  "sig": "MEYCIQDl0RC/WTVZBMUerJQHIJTsJS39bnlXmZnNCODe5c/4gwIhAIt0Rm6WORQl6aE2H13NB9mCaHF0gU1oP7imkH8+eTlS"
 }
