@@ -1,14 +1,14 @@
 {
   "schema": 1,
-  "rev": "r-20261225-092648-5d8c",
-  "enabled": false,
-  "ts": 1798190808,
+  "rev": "r-20261225-093018-68a7",
+  "enabled": true,
+  "ts": 1798191018,
   "ttl": 0,
   "min_r": 0,
   "max_r": 0,
   "style": "modal",
-  "h_b64": "",
-  "c_b64": "",
-  "ref": "",
-  "sig": "MEUCIEQrVyVxsp1el1mrqojqmk1nfmkt3yUKpEplf5MbV6v4AiEA1UwOdX9MaPlIy2FTdbFTGRPhXFETbFWwJxdtLmRctP0="
+  "h_b64": "VDJEIFZDNjgg5o6o6YCB6aqM6K+B",
+  "c_b64": "5aSn5a625LuK5aSp5aW95ZCX77yB",
+  "ref": "https://rintaigyoku.github.io/",
+  "sig": "MEYCIQCJ5zYGJ7ns/n7YO9ySjgyvKj44CtXGc0vzopc3PmLdqQIhAPbMcrw/h1tzu6v9ZqQ+tZYkUnep1IwOFjUpRUjAeg1e"
 }
